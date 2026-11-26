@@ -1,0 +1,343 @@
+:root {
+    --navy-900: #0b192c;
+    --navy-800: #102a43;
+    --blue-700: #124e78;
+    --blue-600: #1d6fa5;
+    --blue-500: #2563eb;
+    --blue-100: #dbeafe;
+    --white: #ffffff;
+    --gray-50: #f8fafc;
+    --gray-100: #f1f5f9;
+    --gray-200: #e2e8f0;
+    --gray-400: #94a3b8;
+    --gray-600: #475569;
+    --black: #0f172a;
+    --success-bg: #dcfce7;
+    --success-txt: #166534;
+    --warn-bg: #fef3c7;
+    --warn-txt: #92400e;
+    --danger-bg: #fee2e2;
+    --danger-txt: #991b1b;
+    --radius: 10px;
+    --shadow: 0 4px 16px rgba(11, 25, 44, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--gray-100);
+    color: var(--black);
+    line-height: 1.5;
+}
+
+a {
+    color: var(--blue-600);
+    text-decoration: none;
+}
+
+.topbar {
+    background: linear-gradient(90deg, var(--navy-900) 0%, var(--blue-700) 100%);
+    color: var(--white);
+    padding: 14px 24px;
+    box-shadow: var(--shadow);
+}
+
+.topbar-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.brand-logo {
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: var(--white);
+    letter-spacing: -0.02em;
+}
+
+.brand-logo span {
+    color: #60a5fa;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.nav-links a, .nav-user {
+    color: var(--white);
+    font-size: 0.92rem;
+    padding: 7px 12px;
+    border-radius: 7px;
+    transition: background 0.15s ease;
+}
+
+.nav-links a:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px 16px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    font-weight: 600;
+    font-size: 0.92rem;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.btn-primary {
+    background: var(--blue-500);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background: var(--blue-600);
+}
+
+.btn-dark {
+    background: var(--black);
+    color: var(--white);
+}
+
+.btn-outline {
+    background: var(--white);
+    color: var(--navy-900);
+    border-color: var(--gray-200);
+}
+
+.btn-outline:hover {
+    border-color: var(--blue-500);
+    color: var(--blue-500);
+}
+
+.btn-danger {
+    background: #dc2626;
+    color: var(--white);
+}
+
+.container {
+    max-width: 1280px;
+    margin: 24px auto;
+    padding: 0 20px;
+}
+
+.filter-bar {
+    background: var(--white);
+    padding: 18px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 24px;
+    border: 1px solid var(--gray-200);
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.field label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--gray-600);
+    text-transform: uppercase;
+}
+
+.field input, .field select, .field textarea {
+    padding: 9px 11px;
+    border: 1px solid var(--gray-200);
+    border-radius: 7px;
+    font-size: 0.95rem;
+    color: var(--black);
+    background: var(--white);
+}
+
+.field input:focus, .field select:focus, .field textarea:focus {
+    outline: none;
+    border-color: var(--blue-500);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--white);
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--gray-200);
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.15s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    background: var(--navy-800);
+}
+
+.card-body {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+}
+
+.price {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--navy-900);
+}
+
+.meta {
+    font-size: 0.86rem;
+    color: var(--gray-600);
+}
+
+.badge {
+    align-self: flex-start;
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.badge-disponible {
+    background: var(--success-bg);
+    color: var(--success-txt);
+}
+
+.badge-reservado {
+    background: var(--warn-bg);
+    color: var(--warn-txt);
+}
+
+.badge-vendido {
+    background: var(--danger-bg);
+    color: var(--danger-txt);
+}
+
+.panel {
+    background: var(--white);
+    padding: 24px;
+    border-radius: var(--radius);
+    border: 1px solid var(--gray-200);
+    box-shadow: var(--shadow);
+}
+
+.alert {
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    font-weight: 500;
+}
+
+.alert-error {
+    background: var(--danger-bg);
+    color: var(--danger-txt);
+}
+
+.alert-success {
+    background: var(--success-bg);
+    color: var(--success-txt);
+}
+
+.chat-layout {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 20px;
+}
+
+.chat-box {
+    max-height: 420px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px;
+    background: var(--gray-50);
+    border-radius: 8px;
+    border: 1px solid var(--gray-200);
+    margin-bottom: 14px;
+}
+
+.msg {
+    max-width: 75%;
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 0.92rem;
+}
+
+.msg-mine {
+    align-self: flex-end;
+    background: var(--blue-500);
+    color: var(--white);
+}
+
+.msg-other {
+    align-self: flex-start;
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    color: var(--black);
+}
+
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+}
+
+.page-link {
+    padding: 8px 13px;
+    border-radius: 7px;
+    border: 1px solid var(--gray-200);
+    background: var(--white);
+    color: var(--navy-900);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.page-link.active {
+    background: var(--blue-500);
+    color: var(--white);
+    border-color: var(--blue-500);
+}
+
+@media (max-width: 768px) {
+    .chat-layout {
+        grid-template-columns: 1fr;
+    }
+}
